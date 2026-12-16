@@ -15,6 +15,7 @@ metadata:
     ignore-check.kube-linter.io/no-liveness-probe: "일회성 Job 은 probe 대상이 아님"
     ignore-check.kube-linter.io/no-readiness-probe: "일회성 Job 은 probe 대상이 아님"
 spec:
+  ttlSecondsAfterFinished: 86400
   backoffLimit: 2
   activeDeadlineSeconds: 120
   template:
