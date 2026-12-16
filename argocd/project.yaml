@@ -4,7 +4,7 @@ metadata:
   name: todo
   namespace: argocd
 spec:
-  description: getting-started-todo-app-fastapi-claude (dev · stg · prod)
+  description: getting-started-todo-app-gemini-agent-workflow (dev · stg · prod)
   sourceRepos:
     - https://github.com/jimin1203/todo-lab-config_helm.git
   destinations:
